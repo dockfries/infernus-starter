@@ -30,7 +30,7 @@ export const chooseLanguage = async (p: Player) => {
 
   const locale = Object.keys(locales)[localeIdx] as LanguageEnum;
   p.locale = locale;
-  p.charset = charsets[charsetIdx];
+  p.inputCharset = p.outputCharset = charsets[charsetIdx];
   p.sendClientMessage(
     ColorEnum.White,
     $t("dialog.lang.change", [localesTitle[locale][locale]], p.locale),
