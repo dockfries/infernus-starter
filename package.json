@@ -23,31 +23,31 @@
     "dev": "cross-env NODE_ENV=development run-p -r dev:server dev:watch",
     "dev:watch": "vite build -m development",
     "dev:server": "nodemon -x \"pnpm exec ./omp-server\" -I",
-    "build": "cross-env NODE_ENV=production vite build",
+    "build": "cross-env NODE_ENV=production tsc --noEmit && vite build",
     "format": "oxfmt",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "prepare": "husky"
   },
   "dependencies": {
-    "@infernus/core": "^0.15.2",
+    "@infernus/core": "^0.16.0",
     "winston": "^3.19.0"
   },
   "devDependencies": {
     "@infernus/types": "^0.1.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "cross-env": "^10.1.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.3",
     "node-gyp": "^13.1.0",
     "nodemon": "^3.1.14",
-    "npm-run-all2": "^9.0.4",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   },
   "lint-staged": {
     "*.{ts,js}": "pnpm run lint",
