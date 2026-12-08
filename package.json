@@ -30,7 +30,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@infernus/core": "^0.16.0",
+    "@infernus/core": "^0.16.1",
     "@infernus/raknet": "^0.16.0",
     "winston": "^3.19.0"
   },
@@ -40,15 +40,15 @@
     "cross-env": "^10.1.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "node-gyp": "^13.1.0",
     "nodemon": "^3.1.14",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "lint-staged": {
     "*.{ts,js}": "pnpm run lint",
