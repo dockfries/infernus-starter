@@ -1,0 +1,60 @@
+{
+  "name": "omp-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A very simple omp server template that uses the samp-node plugin and the @infernus/core library.",
+  "keywords": [
+    "sa-mp",
+    "sa:mp",
+    "open.mp",
+    "omp",
+    "gamemode",
+    "samp-node"
+  ],
+  "homepage": "https://github.com/dockfries/infernus-starter#readme",
+  "bugs": {
+    "url": "https://github.com/dockfries/infernus-starter/issues"
+  },
+  "author": "dockfries",
+  "type": "module",
+  "scripts": {
+    "serve": "cross-env NODE_ENV=production pnpm exec ./omp-server",
+    "dev": "rimraf dist && cross-env NODE_ENV=development run-p -r dev:server dev:watch",
+    "dev:watch": "vite build -m development",
+    "dev:server": "wait-on dist/bundle.js && nodemon -x \"pnpm exec ./omp-server\" -I",
+    "build": "cross-env NODE_ENV=production tsrs --noEmit && vite build",
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@infernus/core": "^0.16.1",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@infernus/types": "^0.1.1",
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "globals": "^17.15.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "node-gyp": "^13.2.0",
+    "nodemon": "^3.1.14",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "rimraf": "^6.1.6",
+    "tsrs": "^7.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "wait-on": "^9.5.1"
+  },
+  "lint-staged": {
+    "*.{ts,js}": "pnpm run lint",
+    "*.{ts,js,json,yml}": "pnpm run format"
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  }
+}
