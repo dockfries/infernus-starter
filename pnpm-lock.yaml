@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@infernus/core':
-        specifier: ^0.16.1
-        version: 0.16.1
+        specifier: ^0.16.2
+        version: 0.16.2
       winston:
         specifier: ^3.19.0
         version: 3.19.0
@@ -103,8 +103,8 @@ packages:
   '@hapi/topo@6.0.2':
     resolution: {integrity: sha512-KR3rD5inZbGMrHmgPxsJ9dbi6zEK+C3ZwUwTa+eMwWLz7oijWUTWD2pMSNNYJAU6Qq+65NkxXjqHr/7LM2Xkqg==}
 
-  '@infernus/core@0.16.1':
-    resolution: {integrity: sha512-Z6iUk62ZwV3lmr4aeyhDjWxskY+2PpGenpQVJU8I+0K2OqzG/LvW6krUE7/HrDl3SbiqoQstP5i6St2MB6bBHQ==}
+  '@infernus/core@0.16.2':
+    resolution: {integrity: sha512-2bwZIOBqBIfho0Ob3pyVB+ckYKKPhQ+tkkZSwOtl2KtX2QC76anaDO/77F8W96NJ+850+eusoc49p9MzkW2JwA==}
 
   '@infernus/types@0.1.1':
     resolution: {integrity: sha512-YH2S2mAm3DA9aezBjI8VlKp9CCt95lFZ7he1DQ2WsdUDWnz6ZjkmiaRCIzTZNSBSxwijk8dcLzJ0X9fs6VVong==}
@@ -1369,7 +1369,7 @@ snapshots:
     dependencies:
       '@hapi/hoek': 11.0.8
 
-  '@infernus/core@0.16.1':
+  '@infernus/core@0.16.2':
     dependencies:
       iconv-lite: 0.7.3
 

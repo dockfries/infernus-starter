@@ -29,7 +29,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@infernus/core": "^0.16.1",
+    "@infernus/core": "^0.16.2",
     "winston": "^3.19.0"
   },
   "devDependencies": {
