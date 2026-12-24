@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dockfries/infernus/main/packages/cli/schemas/infernus.schema.json",
+  "lockfileVersion": 1,
+  "dependencies": {
+    "openmultiplayer/open.mp": {
+      "version": "v1.6.7.3218",
+      "component": false
+    },
+    "dockfries/samp-node": {
+      "version": "2.6.1",
+      "component": false
+    },
+    "dockfries/Pawn.RakNet": {
+      "version": "1.7.0-omp",
+      "component": true
+    },
+    "dockfries/samp-streamer-plugin": {
+      "version": "v2.9.6",
+      "component": false
+    }
+  }
+}
